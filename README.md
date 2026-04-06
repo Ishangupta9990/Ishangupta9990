@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Ishan Gupta, an 18-year-old BTech CSE (AI/ML) student passionate about tech and building things<br>	•	🔭 Currently exploring real-world projects while developing a practical understanding of AI/ML<br>	•	🤝 Looking to collaborate on AI-based projects and web applications<br>	•	🧠 Open to guidance on scaling projects, deployment, and system design<br>	•	🌱 Comfortable with Python and C++, and currently learning Java and core CS concepts<br>	•	⚡ I prefer learning by building, not just consuming theory
+👋 Hi, I’m Ishan Gupta, an 19-year-old BTech CSE (AI/ML) student passionate about tech and building things<br>	•	🔭 Currently exploring real-world projects while developing a practical understanding of AI/ML<br>	•	🤝 Looking to collaborate on AI-based projects and web applications<br>	•	🧠 Open to guidance on scaling projects, deployment, and system design<br>	•	🌱 Comfortable with Python and C++, and currently learning Java and core CS concepts<br>	•	⚡ I prefer learning by building, not just consuming theory
 
 
 ## 🌐 Socials:
